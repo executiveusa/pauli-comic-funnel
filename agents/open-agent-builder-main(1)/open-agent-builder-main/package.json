@@ -78,7 +78,7 @@
     "classnames": "^2.5.1",
     "clsx": "^2.1.0",
     "convex": "^1.45.0",
-    "convex-helpers": "^0.1.124",
+    "convex-helpers": "^0.1.132",
     "copy-to-clipboard": "^4.0.2",
     "framer-motion": "^13.2.0",
     "geist": "^1.7.2",
