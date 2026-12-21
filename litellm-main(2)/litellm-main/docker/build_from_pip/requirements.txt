@@ -1,4 +1,4 @@
-litellm[proxy]==1.100.1 # Specify the litellm version you want to use
+litellm[proxy]==1.109.0 # Specify the litellm version you want to use
 prometheus_client
 langfuse
 prisma
